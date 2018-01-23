@@ -16,7 +16,7 @@ Solution:
 */
 //i =2, j=3 , nums.length= 4
 //sum1 = 6 sum2 = 6 
-public boolean canBalance(int[] nums) {
+`public boolean canBalance(int[] nums) {
   
   int i = 0;
   int sum1 =0, sum2=0;
@@ -52,3 +52,4 @@ public boolean canBalance(int[] nums) {
   
 }
 
+`
